@@ -1,0 +1,85 @@
+.header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  border: 3px solid #DCAE96; /* Dusty Rose border */
+  background-color: #DCAE96; /* Fill inside with Dusty Rose */
+  padding: 10px 20px;        /* Adds space inside the border */
+  color: #4B2E2E;            /* Coffee brown text for contrast */
+  font-family: 'Arial', sans-serif;
+  text-align: center;
+  border-radius: 8px;    
+
+}
+
+.shop-title {
+  font-size: 2em;
+  color: #4B2E2E;
+}
+
+.shop-logo {
+  width: 80px;
+  height: auto;
+}
+``
+
+
+.item-name {
+  display: flex;
+  justify-content: space-between;
+  align-items: left ;
+  font-family: Arial, sans-serif;
+  font-size: 1.2em;
+}
+
+.item-name, .price {
+  margin: 0;
+}
+
+
+
+.items {
+  background-color: #DCAE96; /* Dusty Rose fill */
+  border: 2px solid #C08081; /* Optional: Rosewood Pink border */
+  border-radius: 12px;       /* Rounded edges */
+  padding: 20px;             /* Space inside the box */
+  margin: 20px auto;         /* Space around the box */
+  max-width: 600px;          /* Optional: limits width for neat layout */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Optional: soft shadow */
+}
+
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin: 20px;
+}
+
+/* Left box */
+.items {
+  background-color: #DCAE96;
+  border: 2px solid #C08081;
+  border-radius: 12px;
+  padding: 20px;
+  width: 55%; /* Smaller width to allow space for right boxes */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Right column */
+.right-column {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 40%; /* Fits next to the left box */
+}
+
+/* Shared box styling */
+.name-for-order,
+.payment {
+  background-color: #DCAE96;
+  border: 2px solid #C08081;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
