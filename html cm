@@ -1,1 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>coffee masters' homepage</title>
+    <link rel="stylesheet" href="coffeemasters.css">
+</head>
+<body>
+<div> 
+    
+<div class="header">
+  <h1 class="shop-title">Nazifa's Coffee</h1>
+  <img src="https://btholt.github.io/complete-intro-to-web-dev-v3/images/coffee_masters_logo.png" alt="Coffee Shop Logo" class="shop-logo">
+</div>
 
+  <div class="items">
+    <h2 class="box-title">ITEMS</h2>
+    <h2 class="item-name">1x Snikers Milkshake</h2>
+   <h2 class="price">£4</h2>
+
+    <ul class="subheadings">
+      <li> milk </li>
+        <li> nuts </li>
+    </ul>
+    
+    <h2 class="item-name">2x Cappuccino</h2>
+    <h2 class="price">£3.50</h2>
+
+    <ul class="subheadings">
+        <li> milk</li>
+
+    </ul>
+     <h2 class="item-name">1x Pain Au Chocolate</h2>
+     <h2 class="price">£2</h2>
+     <ul class="subheadings">
+      <li> milk </li>
+        <li> eggs </li>
+    </ul>
+  </div>
+
+  <div class="name-for-order">
+    <h1 class="box-title">Name</h1>
+    <h2 class="subheading"> Enter your Name: </h2>
+    <input type="text"/>
+  </div>
+
+  <div class="payment">
+    <h1 class="box-title">Payment</h1>
+     <h2 class="subheading"> Card Number </h2>
+    <input type="text"/>
+
+    <h2 class="subheading"> Cvv </h2>
+    <input type="text"/>
+  </div>
+
+
+<p> Subtotal: £9.00 </p>
+<p> Tax: 0.50</p>
+<p class="total">Total: £10.00</p>
+
+<p class="final-byebye">Place order</p>
+
+
+</div>
+
+  
+</body>
+</html>
